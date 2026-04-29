@@ -8,7 +8,7 @@ Esta página resume la evolución del producto y las versiones definidas durante
 
 | Versión | Fecha | Estado | Descripción |
 |---|---|---|---|
-| v1.0.0 | 2026-04-06 | Liberada | Versión base del sistema con autenticación institucional, publicaciones, perfil, amistades y estructura inicial del proyecto. |
+| v1.0.0 | 2026-04-24 | Liberada | Versión base del sistema con autenticación institucional, publicaciones, perfil, amistades y estructura inicial del proyecto. |
 | v1.1.0 | 2026-04-29 | Liberada | Versión consolidada con chat privado, panel de administración, moderación, bloqueo de usuarios, mejoras de visibilidad, despliegue en VPS, documentación, calidad y seguridad. |
 
 ## Resumen de evolución
